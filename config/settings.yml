@@ -71,8 +71,6 @@ defaults: &defaults
     default_site_name: <%= ENV['SETTING_APP_DEFAULT_SITE_NAME'] %>
     max_sidekiq_usage: <%= ENV['SETTING_APP_MAX_SIDEKIQ_USAGE'] %>
     asset_host: <%= ENV['SETTING_APP_ASSET_HOST'] %>
-    sentry_dsn: <%= ENV['SETTING_APP_SENTRY_DSN'] %>
-    sentry_ruby_dsn: <%= ENV['SETTING_APP_SENTRY_RUBY_DSN'] %>
     sms_privoder: <%= ENV['SETTING_APP_SMS_PRIVODER'] %>
     sms_service: <%= ENV['SETTING_APP_SMS_SERVICE'] %>
     welcome_page: <%= [ENV['SETTING_WELCOME_PAGE'], ENV['SETTING_APP_WELCOME_PAGE']].find { |value| !value.to_s.empty? } %>
